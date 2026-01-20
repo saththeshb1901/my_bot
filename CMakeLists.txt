@@ -36,5 +36,10 @@ install(
   DIRECTORY config description launch worlds
   DESTINATION share/${PROJECT_NAME}
 )
+find_package(ament_cmake REQUIRED)
 
+# PASTE THIS NEW BLOCK HERE:
+install(DIRECTORY launch
+  DESTINATION share/${PROJECT_NAME}
+)
 ament_package()
